@@ -157,7 +157,7 @@
 | [Viguru24/CosmoWhisper-Downloads](https://github.com/Viguru24/CosmoWhisper-Downloads) | **CosmoWhisper Releases** | Official Windows Installer Binary Releases (`v2.2.18`) |
 | [Viguru24/viguru24.github.io](https://github.com/Viguru24/viguru24.github.io) | **Showcase Portal** | Sovereign Software Suite Web Portal ([viguru24.github.io](https://viguru24.github.io)) |
 | [Viguru24/Curriculum-Vitae](https://github.com/Viguru24/Curriculum-Vitae) | **Curriculum Vitae** | Louis De Souza — Senior Network Analyst & Principal Systems Architect |
-| [Viguru24/rotary-club-website](https://github.com/Viguru24/rotary-club-website) | **Rotary Club of Caterham** | Community Website & Easter Bunny Fun Run Event Platform |
+| [Viguru24/rotary-club-website](https://github.com/Viguru24/rotary-club-website) | **Rotary Club of Caterham** | Community Website & Event Management Platform |
 | [Viguru24/queen-of-clean-demo](https://github.com/Viguru24/queen-of-clean-demo) | **Queen of Clean London** | Cleaning Service Website Showcase ([queenofcleanlondon.co.uk](https://queenofcleanlondon.co.uk)) |
 | [Viguru24/Antigravity](https://github.com/Viguru24/Antigravity) | **Antigravity** | Sovereign AI Workspace & Developer Utilities |
 | [Viguru24/multigravity-pro](https://github.com/Viguru24/multigravity-pro) | **MultiGravity Pro** | Multi-Profile Antigravity IDE Runner (Fork) |
